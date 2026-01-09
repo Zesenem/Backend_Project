@@ -1,0 +1,49 @@
+---
+config:
+  layout: dagre
+  flowchart:
+    htmlLabels: false
+---
+erDiagram
+    USER {
+        String id PK
+        String email
+        String password
+        String playerName
+        DateTime createdAt
+    }
+
+    ITEM {
+        Int id PK
+        String name
+        String slot
+        Boolean isMembers
+        Boolean tradeable
+        String icon
+        Int price
+        DateTime priceUpdatedAt
+
+        Json stats
+        Json requirements
+        DateTime createdAt
+        DateTime updatedAt
+    }
+
+    MONSTER {
+        Int id PK
+        String name
+        Int combatLvl
+        Json stats
+        DateTime createdAt
+        DateTime updatedAt
+    }
+
+    USER_BANK_ITEM {
+        Int id PK
+        String userId FK
+        Int itemId FK
+        Int quantity
+    }
+
+    USER ||--o{ USER_BANK_ITEM : "has"
+    ITEM ||--o{ USER_BANK_ITEM : "has"

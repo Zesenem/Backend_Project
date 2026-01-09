@@ -1,0 +1,117 @@
+generator client {
+    provider = "prisma-client-js"
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model User {
+    id         String   @id @default(uuid())
+    email      String   @unique
+    password   String
+    createdAt  DateTime @default(now())
+    playerName String?
+
+    // loadouts Loadout[]
+    // results  CalculatorResult[]
+    bank UserBankItem[]
+}
+
+model Item {
+    id             Int       @id
+    name           String
+    slot           String
+    isMembers      Boolean
+    tradeable      Boolean
+    icon           String?
+    price          Int?
+    priceUpdatedAt DateTime?
+
+    stats        Json
+    requirements Json?
+
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+
+    // loadoutItems LoadoutItem[]
+    bankItems UserBankItem[]
+
+    @@index([slot])
+}
+
+model Monster {
+    id        Int    @id
+    name      String
+    combatLvl Int
+
+    stats Json
+
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+}
+
+model UserBankItem {
+    id       Int @id @default(autoincrement())
+    quantity Int
+
+    userId String
+    user   User   @relation(fields: [userId], references: [id])
+
+    itemId Int
+    item   Item @relation(fields: [itemId], references: [id])
+
+    @@unique([userId, itemId])
+    @@index([userId])
+    @@index([itemId])
+}
+
+// In place for future loadout persistence
+// model Loadout {
+//     id        Int      @id @default(autoincrement())
+//     name      String
+//     createdAt DateTime @default(now())
+
+//     userId String?
+//     user   User?   @relation(fields: [userId], references: [id])
+
+//     items LoadoutItem[]
+
+//     @@index([userId])
+// }
+
+// In place for future loadout persistence
+// model LoadoutItem {
+//     id       Int @id @default(autoincrement())
+//     quantity Int @default(1)
+
+//     loadoutId Int
+//     itemId    Int
+
+//     loadout Loadout @relation(fields: [loadoutId], references: [id])
+//     item    Item    @relation(fields: [itemId], references: [id])
+
+//     @@unique([loadoutId, itemId])
+// }
+
+// enum CalculatorType {
+//     DPS
+//     LOADOUT_OPTIMIZATION
+// }
+
+// In place for future calculator result persistence
+// model CalculatorResult {
+//     id        String   @id @default(uuid())
+//     createdAt DateTime @default(now())
+
+//     userId String?
+//     user   User?   @relation(fields: [userId], references: [id])
+
+//     calculator CalculatorType
+//     inputs     Json
+//     result     Json
+
+//     @@index([userId])
+//     @@index([calculator])
+// }

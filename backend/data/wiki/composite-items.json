@@ -1,0 +1,89 @@
+[
+  {
+    "id": 31097,
+    "name": "Avernic treads (max)",
+    "components": [
+      { "id": 31088, "name": "Avernic treads" },
+      { "id": 13239, "name": "Primordial boots" },
+      { "id": 13237, "name": "Pegasian boots" },
+      { "id": 13235, "name": "Eternal boots" }
+    ],
+    "note": "Sum of all 4 boots"
+  },
+  {
+    "id": 21295,
+    "name": "Infernal cape",
+    "components": [],
+    "fixedPrice": 0,
+    "note": "Untradeable - obtained from Inferno, no market value"
+  },
+  {
+    "id": 28947,
+    "name": "Dizana's quiver",
+    "components": [],
+    "fixedPrice": 0,
+    "note": "Untradeable - obtained from Colosseum, no market value"
+  },
+  {
+    "id": 22981,
+    "name": "Ferocious gloves",
+    "components": [{ "id": 22983, "name": "Hydra leather" }],
+    "note": "Made from hydra leather"
+  },
+  {
+    "id": 21006,
+    "name": "Kodai wand",
+    "components": [
+      { "id": 21034, "name": "Kodai insignia" },
+      { "id": 11791, "name": "Master wand" }
+    ],
+    "note": "Kodai insignia + Master wand"
+  },
+  {
+    "id": 22322,
+    "name": "Avernic defender",
+    "components": [
+      { "id": 22477, "name": "Avernic defender hilt" },
+      { "id": 12954, "name": "Dragon defender" }
+    ],
+    "note": "Hilt + dragon defender (dragon defender is ~0 value)"
+  },
+  {
+    "id": 25865,
+    "name": "Bow of faerdhinen",
+    "components": [{ "id": 25859, "name": "Enhanced crystal weapon seed" }],
+    "note": "Made from enhanced crystal weapon seed"
+  },
+  {
+    "id": 23995,
+    "name": "Blade of saeldor",
+    "components": [{ "id": 25859, "name": "Enhanced crystal weapon seed" }],
+    "note": "Made from enhanced crystal weapon seed"
+  },
+  {
+    "id": 6570,
+    "name": "Fire cape",
+    "components": [],
+    "fixedPrice": 0,
+    "note": "Untradeable - obtained from Fight Caves, no market value"
+  },
+  {
+    "id": 21898,
+    "name": "Ava's assembler",
+    "components": [],
+    "fixedPrice": 0,
+    "note": "Untradeable - obtained from DS2, requires Vorkath head"
+  },
+  {
+    "id": 22325,
+    "name": "Scythe of vitur",
+    "components": [{ "id": 22486, "name": "Scythe of vitur (uncharged)" }],
+    "note": "Charged version uses uncharged price"
+  },
+  {
+    "id": 22323,
+    "name": "Sanguinesti staff",
+    "components": [{ "id": 22481, "name": "Sanguinesti staff (uncharged)" }],
+    "note": "Charged version uses uncharged price"
+  }
+]

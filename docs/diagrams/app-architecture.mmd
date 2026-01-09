@@ -1,0 +1,26 @@
+---
+config:
+  layout: dagre
+---
+flowchart TB
+  subgraph Frontend["Frontend (React)"]
+    UI["GearSage UI"]
+  end
+
+  subgraph Backend["Backend API (Fastify)"]
+    API["Auth, Bank, Items, Monsters, Calculator"]
+    SCRIPTS["Data fetch scripts (items/monsters/prices)"]
+  end
+
+  subgraph DB["Postgres DB"]
+    USER[(User)]
+    ITEM[(Item)]
+    MONSTER[(Monster)]
+    BANK[(UserBankItem)]
+  end
+
+  UI --> API
+  API --> USER & ITEM & MONSTER & BANK
+  SCRIPTS --> ITEM & MONSTER
+  API -- fetch live prices --> PRICEAPI["OSRS Wiki Prices API"]
+  SCRIPTS -- fetch item/monster data --> WIKIAPI["OSRS Wiki Data API"]

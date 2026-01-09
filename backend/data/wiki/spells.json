@@ -1,0 +1,287 @@
+[
+  {
+    "name": "Bind",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Blood barrage",
+    "maxHit": 29,
+    "source": "csv"
+  },
+  {
+    "name": "Blood blitz",
+    "maxHit": 25,
+    "source": "csv"
+  },
+  {
+    "name": "Blood burst",
+    "maxHit": 21,
+    "source": "csv"
+  },
+  {
+    "name": "Blood rush",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Claws of Guthix",
+    "maxHit": 30,
+    "source": "csv"
+  },
+  {
+    "name": "Confuse",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Crumble Undead",
+    "maxHit": 15,
+    "source": "csv"
+  },
+  {
+    "name": "Curse",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Dark Demonbane",
+    "maxHit": 30,
+    "source": "csv"
+  },
+  {
+    "name": "Earth blast",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Earth bolt",
+    "maxHit": 12,
+    "source": "csv"
+  },
+  {
+    "name": "Earth strike",
+    "maxHit": 8,
+    "source": "csv"
+  },
+  {
+    "name": "Earth surge",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Earth wave",
+    "maxHit": 20,
+    "source": "csv"
+  },
+  {
+    "name": "Enfeeble",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Entangle",
+    "maxHit": 5,
+    "source": "csv"
+  },
+  {
+    "name": "Fire blast",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Fire bolt",
+    "maxHit": 12,
+    "source": "csv"
+  },
+  {
+    "name": "Fire strike",
+    "maxHit": 8,
+    "source": "csv"
+  },
+  {
+    "name": "Fire surge",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Fire wave",
+    "maxHit": 20,
+    "source": "csv"
+  },
+  {
+    "name": "Flames of Zamorak",
+    "maxHit": 30,
+    "source": "csv"
+  },
+  {
+    "name": "Ghostly Grasp",
+    "maxHit": 12,
+    "source": "csv"
+  },
+  {
+    "name": "Iban Blast",
+    "maxHit": 25,
+    "source": "csv"
+  },
+  {
+    "name": "Ice barrage",
+    "maxHit": 30,
+    "source": "csv"
+  },
+  {
+    "name": "Ice blitz",
+    "maxHit": 26,
+    "source": "csv"
+  },
+  {
+    "name": "Ice burst",
+    "maxHit": 22,
+    "source": "csv"
+  },
+  {
+    "name": "Ice rush",
+    "maxHit": 17,
+    "source": "csv"
+  },
+  {
+    "name": "Inferior Demonbane",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Saradomin Strike",
+    "maxHit": 30,
+    "source": "csv"
+  },
+  {
+    "name": "Shadow barrage",
+    "maxHit": 28,
+    "source": "csv"
+  },
+  {
+    "name": "Shadow blitz",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Shadow burst",
+    "maxHit": 19,
+    "source": "csv"
+  },
+  {
+    "name": "Shadow rush",
+    "maxHit": 15,
+    "source": "csv"
+  },
+  {
+    "name": "Skeletal Grasp",
+    "maxHit": 17,
+    "source": "csv"
+  },
+  {
+    "name": "Smoke barrage",
+    "maxHit": 27,
+    "source": "csv"
+  },
+  {
+    "name": "Smoke blitz",
+    "maxHit": 23,
+    "source": "csv"
+  },
+  {
+    "name": "Smoke burst",
+    "maxHit": 17,
+    "source": "csv"
+  },
+  {
+    "name": "Smoke rush",
+    "maxHit": 14,
+    "source": "csv"
+  },
+  {
+    "name": "Snare",
+    "maxHit": 2,
+    "source": "csv"
+  },
+  {
+    "name": "Stun",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Superior Demonbane",
+    "maxHit": 23,
+    "source": "csv"
+  },
+  {
+    "name": "Tele Block",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Undead Grasp",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Vulnerability",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Water blast",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Water bolt",
+    "maxHit": 12,
+    "source": "csv"
+  },
+  {
+    "name": "Water strike",
+    "maxHit": 8,
+    "source": "csv"
+  },
+  {
+    "name": "Water surge",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Water wave",
+    "maxHit": 20,
+    "source": "csv"
+  },
+  {
+    "name": "Weaken",
+    "maxHit": 0,
+    "source": "csv"
+  },
+  {
+    "name": "Wind blast",
+    "maxHit": 16,
+    "source": "csv"
+  },
+  {
+    "name": "Wind bolt",
+    "maxHit": 12,
+    "source": "csv"
+  },
+  {
+    "name": "Wind strike",
+    "maxHit": 8,
+    "source": "csv"
+  },
+  {
+    "name": "Wind surge",
+    "maxHit": 24,
+    "source": "csv"
+  },
+  {
+    "name": "Wind wave",
+    "maxHit": 20,
+    "source": "csv"
+  }
+]
